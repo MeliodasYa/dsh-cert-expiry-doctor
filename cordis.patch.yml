@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-cert-expiry-doctor
+      name: "dsh-cert-expiry-doctor"
